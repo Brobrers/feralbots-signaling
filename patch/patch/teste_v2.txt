@@ -1,2 +1,0 @@
-FeralBots - patch de teste v2
-Se voce esta lendo isto em user://patch/teste_v2.txt, o auto-patch baixou e aplicou.

@@ -1,37 +1,13 @@
 {
-  "version": 4,
-  "notes": "Nova musica Purenininow",
-  "exe_version": 1,
-  "files": [
-    {
-      "path": "bgm/arena/Purenininow.ogg",
-      "url": "/patch/files/bgm/arena/Purenininow.ogg",
-      "sha256": "17e7e6776648d4581934d86d5a250e4a6674ac1088712bd434764d890f2fac3c",
-      "size": 306115
-    },
-    {
-      "path": "bgm/arena/Purenininow.ogg.import",
-      "url": "/patch/files/bgm/arena/Purenininow.ogg.import",
-      "sha256": "23946d167b061529dc35f8a440ab50e7fae8909b372fffaf7ead5d0ba8bb60a6",
-      "size": 411
-    },
-    {
-      "path": "patch/teste_v1.txt",
-      "url": "/patch/files/patch/teste_v1.txt",
-      "sha256": "c12ab37572a438ee2f977884b9483ce58bffa25f0fd509a07dea6e67651ec7d5",
-      "size": 115
-    },
-    {
-      "path": "publicar.cmd - Copia.txt",
-      "url": "/patch/files/publicar.cmd - Copia.txt",
-      "sha256": "cbdbdc96e19badf0f37302cff259a99a49a09323effdc396e516920e04b4263a",
-      "size": 646
-    },
-    {
-      "path": "publicar.cmd.txt",
-      "url": "/patch/files/publicar.cmd.txt",
-      "sha256": "c54b26b5f39a2efd433024008b0700c7971f14555bdf46d0d913074f1f3a77a6",
-      "size": 871
-    }
-  ]
+ "version": 5,
+ "notes": "Remove Purenininow e limpa patch",
+ "exe_version": 1,
+ "files": [
+  {
+   "path": "patch/teste_v1.txt",
+   "url": "/patch/files/patch/teste_v1.txt",
+   "sha256": "b0991a1147b1f5fd26a0db512a9648cea7414d7b180018502c0a441567665574",
+   "size": 115
+  }
+ ]
 }
